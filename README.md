@@ -1,2 +1,83 @@
-# 8-Bit-TMR-ALU
-Design and FPGA implementation of an 8-bit Triple Modular Redundancy (TMR) ALU using SystemVerilog.
+# 8-Bit Triple Modular Redundancy (TMR) ALU Using SystemVerilog
+
+## Project Overview
+
+This project presents the design and FPGA implementation of an 8-bit Arithmetic Logic Unit (ALU) using Triple Modular Redundancy (TMR) for fault tolerance.
+
+The design consists of three identical ALU modules operating in parallel. XOR-based fault injection is used to simulate faults in individual ALU outputs, while a majority voter selects the correct output when one replica is faulty.
+
+A normal ALU is also implemented as a reference for comparison.
+
+## Features
+
+- 8-bit ALU supporting eight arithmetic and logical operations.
+- Triple Modular Redundancy architecture with three ALU replicas.
+- XOR-based fault injection for individual ALU outputs.
+- Bitwise majority voter for fault masking.
+- Normal ALU for reference comparison.
+- SystemVerilog-based verification environment with scoreboard and functional coverage.
+- FPGA demonstration using the Nexys 4 DDR board.
+
+## Supported Operations
+
+| Opcode | Operation |
+|---|---|
+| 000 | Addition |
+| 001 | Subtraction |
+| 010 | Bitwise AND |
+| 011 | Bitwise OR |
+| 100 | Bitwise XOR |
+| 101 | Bitwise NOT A |
+| 110 | Left Shift |
+| 111 | Right Shift |
+
+## TMR Architecture
+
+Three identical ALU instances receive the same inputs. Fault injectors introduce controlled output-bit errors, and a majority voter performs bitwise voting across the three outputs.
+
+The architecture is designed to mask a single faulty replica at the voter output.
+
+## Verification
+
+The verification environment includes:
+- Generator
+- Driver
+- Monitor
+- Scoreboard
+- Functional coverage
+
+The scoreboard independently calculates expected results and checks the normal ALU, individual ALU outputs and final TMR output.
+
+## FPGA Implementation
+
+**Board:** Nexys 4 DDR
+
+**FPGA:** Artix-7
+
+The design uses board switches to provide ALU inputs and operation selection. Push buttons control fault injection, while LEDs display the individual/reference and final TMR outputs.
+
+## Tools and Technologies
+
+- SystemVerilog
+- Vivado
+- EDA Playground
+- Nexys 4 DDR FPGA
+- Functional Verification
+
+## Project Structure
+
+```text
+8-Bit-TMR-ALU/
+├── RTL/
+├── Verification/
+├── FPGA/
+├── Documentation/
+├── Demonstration/
+└── Results/
+```
+
+## Project Type
+
+ECE Mini Project
+
+**Institution:** BMS Institute of Technology and Management
