@@ -81,3 +81,31 @@ The design uses board switches to provide ALU inputs and operation selection. Pu
 ECE Mini Project
 
 **Institution:** BMS Institute of Technology and Management
+
+## Results and Demonstration
+
+### Simulation Results
+Simulation was performed using EDA Playground with a SystemVerilog verification environment.
+
+- 32 successful transactions
+- 0 failed transactions
+- 100% functional coverage
+
+### Waveform and Verification Evidence
+
+See the [`EDA Playground Results`](Results/EDA_Playground/) folder for simulation waveforms and verification output.
+
+### FPGA Implementation
+
+The design was implemented and demonstrated on the Nexys 4 DDR FPGA board using Vivado.
+
+See the [`Vivado Results`](Results/Vivado/) folder for implementation screenshots and reports.
+
+### FPGA Demonstration
+
+The FPGA demonstration video is available [here](Demonstration/FPGA_Demo.mp4).
+
+### Project Documentation
+
+- [Project Report](Documentation/Project_Report.pdf)
+- [Project Presentation](Documentation/Project_Presentation.pptx)
